@@ -1,0 +1,9 @@
+# generated results and figures
+outputs/
+# original BeeImage dataset (download from Kaggle, see README)
+data/bee_imgs/
+data/bee_data.csv
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
