@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "BeeHealth-XAI: Explainable and imbalance-aware honey bee health classification for precision apiculture"
+version: 1.0.0
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/drmohammedmostafa10-glitch/BeeDetectionClassification"
+authors:
+  - family-names: Ahmed
+    given-names: Mohammed M.
+    orcid: "https://orcid.org/0000-0001-6187-6012"
+    affiliation: "Faculty of Computing and Information Technology, Sohar University, Sohar, Oman"
+keywords:
+  - Apis mellifera
+  - Varroa destructor
+  - honey bee health
+  - precision apiculture
+  - class imbalance
+  - explainable artificial intelligence

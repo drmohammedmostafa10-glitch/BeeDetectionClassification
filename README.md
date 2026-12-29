@@ -49,7 +49,7 @@ bee_health_pipeline.py        Steps 1-7: features, resampling and feature-select
                               auxiliary pollen tasks -> outputs/pipeline/
 analysis/
   extended_evaluation.py      MCC, kappa, ROC/PR, bootstrap CIs, McNemar tests, timing, t-SNE, figures
-  make_figures.py             Figures 2-6 of the paper
+  make_figures.py             Result figures of the paper and its supplementary material
   shap_analysis.py            TreeSHAP (extra trees), permutation importance (SVM), XAI figures
   xai_varroa_check.py         Checks behind the statements on the two Varroa categories
 data/

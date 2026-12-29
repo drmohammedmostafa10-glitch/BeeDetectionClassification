@@ -1,0 +1,25 @@
+{
+  "title": "BeeHealth-XAI: Explainable and imbalance-aware honey bee health classification for precision apiculture",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "<p>Code and extracted feature matrix for the study <em>BeeHealth-XAI: Explainable and imbalance-aware honey bee health classification for precision apiculture</em>. Single-bee images from the public BeeImage dataset are described by 561 hand-crafted colour, shape and texture descriptors. Six resampling strategies, five feature-selection schemes and six classifiers are compared under imbalance-sensitive criteria, and the decisions are explained with exact TreeSHAP attributions and permutation importance. The repository reproduces all results reported in the paper.</p>",
+  "creators": [
+    {
+      "name": "Ahmed, Mohammed M.",
+      "affiliation": "Faculty of Computing and Information Technology, Sohar University, Oman; Faculty of Computers and Artificial Intelligence, University of Sadat City, Egypt",
+      "orcid": "0000-0001-6187-6012"
+    }
+  ],
+  "keywords": [
+    "Apis mellifera",
+    "Varroa destructor",
+    "honey bee health",
+    "precision apiculture",
+    "class imbalance",
+    "SMOTE-ENN",
+    "hand-crafted image features",
+    "explainable artificial intelligence",
+    "SHAP"
+  ],
+  "license": "MIT"
+}
