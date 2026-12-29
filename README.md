@@ -1,5 +1,7 @@
 # BeeHealth-XAI
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25762996.svg)](https://doi.org/10.5281/zenodo.25762996)
+
 **Explainable and imbalance-aware honey bee health classification for precision apiculture**
 
 This repository contains the code and the extracted feature matrix for the study
@@ -104,7 +106,11 @@ dataset licence and cite it when using the data.
 
 ## Citation
 
-Citation details will be added once the paper is published.
+If you use this code or the feature matrix, please cite the archived software:
+
+> Ahmed, M. M. (2026). *BeeHealth-XAI: Explainable and imbalance-aware honey bee health classification for precision apiculture* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25762997
+
+The DOI [10.5281/zenodo.25762996](https://doi.org/10.5281/zenodo.25762996) always resolves to the latest version. The reference of the accompanying paper will be added once it is published.
 
 ## License
 

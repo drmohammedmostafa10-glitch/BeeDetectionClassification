@@ -3,6 +3,14 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "BeeHealth-XAI: Explainable and imbalance-aware honey bee health classification for precision apiculture"
 version: 1.0.0
+doi: 10.5281/zenodo.25762996
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25762996
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.25762997
+    description: Version 1.0.0
 date-released: 2026-12-29
 license: MIT
 repository-code: "https://github.com/drmohammedmostafa10-glitch/BeeDetectionClassification"
