@@ -4,7 +4,7 @@
 
 This repository contains the code and the extracted feature matrix for the study
 *BeeHealth-XAI: Explainable and imbalance-aware honey bee health classification for precision apiculture*
-by Mohammed Mostafa Ahmed (Sohar University, Oman) and Noha MM. Abdelnapi (Suez University, Egypt).
+by Mohammed M. Ahmed (Faculty of Computing and Information Technology, Sohar University, Oman).
 
 Single-bee images are described by 561 hand-crafted colour, shape and texture descriptors. The class imbalance
 is handled by resampling (six strategies are compared), a compact feature subset is selected, and six
